@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bien Vivir Paisagismo | Consultoria de Plantas & Jardinagem no Rio de Janeiro</title>
+    <meta name="description" content="Bien Vivir Paisagismo: Consultoria especializada em plantas, projetos de varandas, jardins verticais, quadros vivos e loja de jardinagem no Centro do Rio de Janeiro. Conheça a história de Paula!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Folha de Estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barra de Acessibilidade & Idioma -->
+    <div class="utility-bar">
+        <div class="container utility-container">
+            <!-- Controle de Tamanho de Fonte -->
+            <div class="accessibility-controls" aria-label="Controles de Acessibilidade">
+                <span class="accessibility-label" data-i18n="accessibility_label">Tamanho do texto:</span>
+                <button type="button" class="btn-font-size" id="btn-font-decrease" aria-label="Diminuir texto" title="Diminuir texto">A-</button>
+                <button type="button" class="btn-font-size active" id="btn-font-reset" aria-label="Texto padrão" title="Tamanho normal">A</button>
+                <button type="button" class="btn-font-size" id="btn-font-increase" aria-label="Aumentar texto" title="Aumentar texto">A+</button>
+            </div>
+
+            <!-- Seletor de Idioma -->
+            <div class="language-switcher" aria-label="Seletor de Idioma">
+                <button type="button" class="lang-btn active" data-lang="pt" id="lang-pt" aria-label="Mudar para Português">
+                    <span class="flag-icon">🇧🇷</span> Português
+                </button>
+                <span class="lang-divider">|</span>
+                <button type="button" class="lang-btn" data-lang="es" id="lang-es" aria-label="Cambiar a Español">
+                    <span class="flag-icon">🇪🇸</span> Español
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cabeçalho Principal -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <img src="images/logo.png" alt="Logo Bien Vivir Paisagismo" class="logo-img">
+                <div class="logo-text-group">
+                    <span class="logo-main"><span class="logo-accent">Bien</span> Vivir</span>
+                    <span class="logo-sub">Paisagismo</span>
+                </div>
+            </a>
+            
+            <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-controls="main-nav" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#inicio" class="nav-link active" data-i18n="nav_home">Início</a></li>
+                    <li><a href="#quem-somos" class="nav-link" data-i18n="nav_about">Quem Somos</a></li>
+                    <li><a href="#servicos" class="nav-link" data-i18n="nav_services">Serviços</a></li>
+                    <li><a href="#loja" class="nav-link" data-i18n="nav_shop">Loja</a></li>
+                    <li><a href="#contato" class="nav-link" data-i18n="nav_contact">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <a href="https://wa.me/5521999584451?text=Ol%C3%A1%21+Gostaria+de+conversar+com+a+Paula+sobre+consultoria+de+plantas." target="_blank" rel="noopener noreferrer" class="btn btn-header btn-outline-gold" id="header-cta" data-i18n="btn_consultor">
+                Falar com a Consultora
+            </a>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- ==========================================
+             1. INÍCIO
+             ========================================== -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-card glass-panel">
+                    <div class="hero-slogan-badge">
+                        <span class="slogan-icon">🌱</span>
+                        <span class="slogan-text" data-i18n="hero_slogan">"Você sonha, nós realizamos"</span>
+                    </div>
+                    <span class="hero-tag" data-i18n="hero_tag">Consultoria de Plantas & Paisagismo Carioca</span>
+                    <h1 class="hero-title" data-i18n="hero_title">Cuidamos de plantas e de pessoas</h1>
+                    <p class="hero-subtitle" data-i18n="hero_subtitle">
+                        Transforme seu ambiente com acolhimento, técnica e sensibilidade. Ajudamos você a cultivar seu refúgio verde no Rio de Janeiro de acordo com a sua realidade, rotina e orçamento.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#quiz" class="btn btn-primary" data-i18n="hero_btn_quiz">Descubra seu Verde</a>
+                        <a href="#servicos" class="btn btn-secondary" data-i18n="hero_btn_services">Nossos Serviços</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferenciais / Ideologia da Bien Vivir -->
+        <section class="diferenciais-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="diferenciais_tag">Nossa Ideologia</span>
+                    <h2 data-i18n="diferenciais_title">Por que escolher a Bien Vivir?</h2>
+                    <p class="section-desc" data-i18n="diferenciais_desc">
+                        Acreditamos que todos podem cultivar plantas em pequenos ou grandes espaços. Nosso trabalho une conhecimento botânico, escuta ativa e carinho.
+                    </p>
+                </div>
+                
+                <div class="diferenciais-grid">
+                    <article class="diferencial-card glass-card">
+                        <div class="diferencial-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 3v18M3 7h18M6 7c0 3 2 5 6 5s6-2 6-5M6 7l-2 8c-1 3.5 3.5 3.5 4 0l-2-8zm12 0l-2 8c-1 3.5 3.5 3.5 4 0l-2-8z" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="dif_card1_title">Consultoria Transparente & Ética</h3>
+                        <p data-i18n="dif_card1_text">Diagnóstico honesto e orientações sem enrolação. Indicamos exatamente o que suas plantas precisam para viver bem.</p>
+                    </article>
+
+                    <article class="diferencial-card glass-card">
+                        <div class="diferencial-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 14.7255 3.09032 17.1962 4.85857 19C5.35857 19.5 5.5 20 5 21C4.5 22 5.5 22 6.5 22C7.5 22 9 21.5 10 20.5C10.6128 21.4641 11.2724 22 12 22Z" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="7.5" cy="10.5" r="1.5" fill="currentColor"/>
+                                <circle cx="11.5" cy="7.5" r="1.5" fill="currentColor"/>
+                                <circle cx="16.5" cy="9.5" r="1.5" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="dif_card2_title">Projetos Personalizados</h3>
+                        <p data-i18n="dif_card2_text">Cada casa e empresa tem sua luz e ventilação. Criamos soluções sob medida para varandas, salas e fachadas.</p>
+                    </article>
+
+                    <article class="diferencial-card glass-card">
+                        <div class="diferencial-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="dif_card3_title">Plantas, Vasos & Quadros Vivos</h3>
+                        <p data-i18n="dif_card3_text">Seleção de espécies selecionadas adaptadas ao Rio, vasos decorativos, substratos e arte viva para compor seu ambiente.</p>
+                    </article>
+
+                    <article class="diferencial-card glass-card">
+                        <div class="diferencial-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M9 12l2 2 4-4M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="dif_card4_title">Conhecimento Técnico & Prático</h3>
+                        <p data-i18n="dif_card4_text">Formação botânica contínua aliada à experiência de campo para garantir saúde foliar e raízes fortes.</p>
+                    </article>
+
+                    <article class="diferencial-card glass-card">
+                        <div class="diferencial-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="dif_card5_title">Atendimento Humanizado</h3>
+                        <p data-i18n="dif_card5_text">Acolhimento com escuta atenciosa. Ensinamos você a cuidar e também cuidamos das suas plantas por você.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: O QUE NOSSOS CLIENTES DIZEM -->
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="test_tag">Depoimentos</span>
+                    <h2 data-i18n="test_title">O que nossos clientes dizem</h2>
+                    <p class="section-desc" data-i18n="test_desc">A experiência de quem transformou seus espaços no Rio de Janeiro com a consultoria de Paula e da Bien Vivir.</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card glass-card">
+                        <div class="stars-rating" aria-label="5 de 5 estrelas">★★★★★</div>
+                        <p class="testimonial-text" data-i18n="test_card1_text">"A Paula tem uma sensibilidade ímpar. Ela entendeu exatamente a luz da minha varanda na Cruz Vermelha e me orientou sobre as regas certas. Minhas plantas nunca estiveram tão viçosas!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AP</div>
+                            <div class="author-info">
+                                <strong data-i18n="test_card1_name">Ana Paula Ribeiro</strong>
+                                <span data-i18n="test_card1_loc">Centro • Varanda Residencial</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card glass-card">
+                        <div class="stars-rating" aria-label="5 de 5 estrelas">★★★★★</div>
+                        <p class="testimonial-text" data-i18n="test_card2_text">"O serviço de Babá de Plantas salvou meu jardim quando viajei por 20 dias a trabalho. Voltei e encontrei todas adubadas e impecáveis. Confiança total!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MS</div>
+                            <div class="author-info">
+                                <strong data-i18n="test_card2_name">Marcelo Silveira</strong>
+                                <span data-i18n="test_card2_loc">Glória • Babá de Plantas</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card glass-card">
+                        <div class="stars-rating" aria-label="5 de 5 estrelas">★★★★★</div>
+                        <p class="testimonial-text" data-i18n="test_card3_text">"Fizemos a instalação do quadro vivo na recepção da nossa clínica. O ambiente ficou acolhedor e os pacientes sempre elogiam o frescor da entrada."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">CL</div>
+                            <div class="author-info">
+                                <strong data-i18n="test_card3_name">Camila Lins</strong>
+                                <span data-i18n="test_card3_loc">Lapa • Paisagismo Corporativo</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             2. QUEM SOMOS (A HISTÓRIA DE PAULA)
+             ========================================== -->
+        <section id="quem-somos" class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <span class="section-tag" data-i18n="about_tag">Nossa Trajetória</span>
+                        <h2 data-i18n="about_title">Quem Somos & A História de Paula</h2>
+                        <p class="about-lead" data-i18n="about_lead">
+                            A Bien Vivir Paisagismo nasceu de uma história de superação, transformação pessoal e conexão profunda com as plantas.
+                        </p>
+                        <p data-i18n="about_p1">
+                            Antes de empreender, <strong>Paula</strong> atuava como assistente social no regime CLT. Sua relação mais intensa com a botânica surgiu em um período de grande dor após a perda de seu pai. Ao lado de sua irmã, começou a adquirir plantas e encontrou no cultivo e no artesanato um refúgio acolhedor para superar um quadro severo de exaustão e reconstruir seu propósito de vida.
+                        </p>
+                        <p data-i18n="about_p2">
+                            Formada em <strong>Serviço Social</strong>, Paula transformou essa escuta generosa em vocação profissional. Começou com uma pequena estrutura em Cabo Frio até estruturar a loja física na <strong>Rua Carlos Sampaio, 57 B, no Centro do Rio de Janeiro</strong>.
+                        </p>
+                        <p data-i18n="about_p3">
+                            Com formação especializada em paisagismo e qualificação contínua, a Bien Vivir une a técnica botânica à sensibilidade humana: <em>vender e cuidar de plantas, mas cuidando também das pessoas.</em>
+                        </p>
+                        
+                        <div class="about-badges">
+                            <div class="about-badge">
+                                <span class="badge-number">Rio</span>
+                                <span class="badge-label" data-i18n="badge_loc">Centro • Cruz Vermelha</span>
+                            </div>
+                            <div class="about-badge">
+                                <span class="badge-number">100%</span>
+                                <span class="badge-label" data-i18n="badge_human">Atendimento Acolhedor</span>
+                            </div>
+                            <div class="about-badge">
+                                <span class="badge-number">Biofilia</span>
+                                <span class="badge-label" data-i18n="badge_bio">Amor à Natureza</span>
+                            </div>
+                        </div>
+
+                        <!-- Pilares Estratégicos / Ideologia SEBRAE -->
+                        <div class="ideology-cards-group">
+                            <div class="ideology-card glass-card">
+                                <span class="ideology-label" data-i18n="ideology_miss_lbl">Missão</span>
+                                <p data-i18n="ideology_miss_txt">Oferecer experiências diferenciadas que transformam ambientes e promovem o bem-estar e a biofilia através do paisagismo humanizado.</p>
+                            </div>
+                            <div class="ideology-card glass-card">
+                                <span class="ideology-label" data-i18n="ideology_vis_lbl">Visão</span>
+                                <p data-i18n="ideology_vis_txt">Tornar-se referência nacional e internacional em paisagismo humanizado e consultoria botânica com propósito.</p>
+                            </div>
+                            <div class="ideology-card glass-card">
+                                <span class="ideology-label" data-i18n="ideology_val_lbl">Valores</span>
+                                <p data-i18n="ideology_val_txt">Ética, Transparência, Comprometimento, Respeito, Dedicação, Paixão pelas Plantas, Humanização e Acolhimento.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image-wrapper">
+                        <div class="about-image-card glass-panel">
+                            <img src="images/varanda.png" alt="Espaço de plantas e cultivo criado por Paula na Bien Vivir Paisagismo" loading="lazy">
+                            <div class="about-quote glass-card">
+                                <p data-i18n="about_quote">"Um cacto tem espinhos e, ainda assim, floresce. O inverno nunca falha em se tornar Primavera." 🌵🌸</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3. SERVIÇOS
+             ========================================== -->
+        <section id="servicos" class="servicos-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="servicos_tag">Portfólio Estratégico</span>
+                    <h2 data-i18n="servicos_title">Nossos Serviços de Paisagismo & Cuidados</h2>
+                    <p class="section-desc" data-i18n="servicos_desc">
+                        "Eu ensino você a cuidar das suas plantas — e também cuido delas para você."
+                    </p>
+                </div>
+
+                <div class="servicos-grid-complete">
+                    <!-- Serviço 1: Consultoria de Plantas -->
+                    <article class="servico-card-item glass-card">
+                        <div class="servico-img-box">
+                            <img src="images/plantas.png" alt="Consultoria de Plantas e Cuidados com Paula" loading="lazy">
+                        </div>
+                        <div class="servico-body">
+                            <span class="servico-badge" data-i18n="srv_badge_consult">Consultoria Botânica</span>
+                            <h3 data-i18n="srv1_title">Consultoria de Plantas & Cuidados</h3>
+                            <p data-i18n="srv1_desc">Diagnóstico botânico presencial ou online, análise de iluminação, ventilação e elaboração de um plano personalizado de cuidados para seu espaço.</p>
+                            <a href="https://wa.me/5521999584451?text=Ol%C3%A1+Paula%2C+gostaria+de+agendar+uma+Consultoria+de+Plantas." target="_blank" rel="noopener noreferrer" class="btn-text" data-i18n="srv_cta">Agendar Consultoria →</a>
+                        </div>
+                    </article>
+
+                    <!-- Serviço 2: Varandas e Sacadas -->
+                    <article class="servico-card-item glass-card">
+                        <div class="servico-img-box">
+                            <img src="images/terraza.png" alt="Design de Jardins para Varandas, Sacadas e Terraços" loading="lazy">
+                        </div>
+                        <div class="servico-body">
+                            <span class="servico-badge" data-i18n="srv_badge_var">Residencial</span>
+                            <h3 data-i18n="srv2_title">Varandas & Sacadas Cariocas</h3>
+                            <p data-i18n="srv2_desc">Projetos sob medida para varandas pequenas e médias, escolhendo vasos e espécies que resistem ao calor, vento e sol do Rio de Janeiro.</p>
+                            <a href="https://wa.me/5521999584451?text=Ol%C3%A1+Paula%2C+gostaria+de+um+projeto+para+minha+Varanda." target="_blank" rel="noopener noreferrer" class="btn-text" data-i18n="srv_cta">Solicitar Projeto →</a>
+                        </div>
+                    </article>
+
+                    <!-- Serviço 3: Corporativo -->
+                    <article class="servico-card-item glass-card">
+                        <div class="servico-img-box">
+                            <img src="images/corporativo.png" alt="Paisagismo Corporativo e Escritórios" loading="lazy">
+                        </div>
+                        <div class="servico-body">
+                            <span class="servico-badge" data-i18n="srv_badge_corp">Empresarial</span>
+                            <h3 data-i18n="srv3_title">Paisagismo Corporativo & Comercial</h3>
+                            <p data-i18n="srv3_desc">Biofilia aplicada a escritórios, clínicas, hotéis e lojas no Centro e Zona Sul para purificar o ar, reduzir o estresse e valorizar a marca.</p>
+                            <a href="https://wa.me/5521999584451?text=Ol%C3%A1+Paula%2C+gostaria+de+um+projeto+Corporativo+para+minha+empresa." target="_blank" rel="noopener noreferrer" class="btn-text" data-i18n="srv_cta">Solicitar Proposta →</a>
+                        </div>
+                    </article>
+
+                    <!-- Serviço 4: Jardins Verticais e Quadros Vivos -->
+                    <article class="servico-card-item glass-card">
+                        <div class="servico-img-box">
+                            <img src="images/moneco.png" alt="Instalação de Jardins Verticais e Quadros Vivos" loading="lazy">
+                        </div>
+                        <div class="servico-body">
+                            <span class="servico-badge" data-i18n="srv_badge_vert">Muros & Arte</span>
+                            <h3 data-i18n="srv4_title">Jardins Verticais & Quadros Vivos</h3>
+                            <p data-i18n="srv4_desc">Paredes verdes exuberantes e quadros botânicos vivos em madeira de reflorestamento, trazendo a natureza para ambientes internos sem ocupar piso.</p>
+                            <a href="https://wa.me/5521999584451?text=Ol%C3%A1+Paula%2C+gostaria+de+um+Jardim+Vertical+ou+Quadro+Vivo." target="_blank" rel="noopener noreferrer" class="btn-text" data-i18n="srv_cta">Ver Opções →</a>
+                        </div>
+                    </article>
+
+                    <!-- Serviço 5: Manutenção e Babá de Plantas -->
+                    <article class="servico-card-item glass-card">
+                        <div class="servico-img-box">
+                            <img src="images/baba.png" alt="Cuidados, Transplante e Babá de Plantas" loading="lazy">
+                        </div>
+                        <div class="servico-body">
+                            <span class="servico-badge" data-i18n="srv_badge_care">Cuidados Especiais</span>
+                            <h3 data-i18n="srv5_title">Manutenção & "Babá de Plantas"</h3>
+                            <p data-i18n="srv5_desc">Poda, adubação, transplante de vasos e o serviço exclusivo de cuidar com carinho das suas plantas na sua casa enquanto você viaja.</p>
+                            <a href="https://wa.me/5521999584451?text=Ol%C3%A1+Paula%2C+preciso+do+servi%C3%A7o+de+Bab%C3%A1+de+Plantas+ou+Manuten%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn-text" data-i18n="srv_cta">Contratar Cuidados →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. CATÁLOGO DIGITAL & PEDIDOS VIA WHATSAPP
+             ========================================== -->
+        <section id="loja" class="loja-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="loja_tag">Catálogo Digital & Loja Física</span>
+                    <h2 data-i18n="loja_title">Plantas Selecionadas & Quadros Vivos</h2>
+                    <p class="section-desc" data-i18n="loja_desc">
+                        Peça seu catálogo atualizado pelo WhatsApp. Enviamos fotos reais das mudas, opções de vasos e links seguros para pagamento via PIX ou cartão!
+                    </p>
+                </div>
+
+                <!-- Banner Destaque: Catálogo & Pagamento Fácil -->
+                <div class="catalogo-banner glass-panel">
+                    <div class="catalogo-banner-content">
+                        <div class="catalogo-badge" data-i18n="cat_badge">📲 Atendimento & Pagamento Fácil</div>
+                        <h3 data-i18n="cat_banner_title">Quer receber nosso catálogo completo no WhatsApp?</h3>
+                        <p data-i18n="cat_banner_desc">Receba fotos das plantas disponíveis na semana, tire dúvidas botânicas direto com a Paula e finalize seu pedido com link de pagamento ou chave PIX.</p>
+                        <div class="catalogo-banner-actions">
+                            <a href="https://wa.me/5521999584451?text=Ol%C3%A1+Paula%2C+gostaria+de+receber+o+cat%C3%A1logo+atualizado+de+plantas+com+os+links+de+pagamento." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large" data-i18n="cat_btn_request">
+                                💬 Pedir Catálogo com Link de Pagamento
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Diagnóstico: Encontre seu Verde -->
+        <section id="quiz" class="quiz-section">
+            <div class="quiz-bg-decoration"></div>
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-i18n="quiz_tag">Diagnóstico Rápido</span>
+                    <h2 data-i18n="quiz_title">Quiz: Encontre seu Verde</h2>
+                    <p class="section-desc" data-i18n="quiz_desc">Responda a 4 perguntas simples sobre sua rotina e espaço, e recomendaremos as espécies e serviços ideais para você.</p>
+                </div>
+
+                <div class="quiz-container glass-panel" id="quiz-card">
+                    <div id="quiz-content">
+                        <!-- Conteúdo interativo injetado via script.js -->
+                    </div>
+                </div>
+
+                <!-- Assistente Botânica IA (Gemini / Google AI Studio) -->
+                <div class="ai-assistant-container glass-panel" id="assistente-ia">
+                    <div class="ai-assistant-header">
+                        <span class="section-tag" data-i18n="ai_tag">Consultoria Inteligente • Gemini IA</span>
+                        <h3 data-i18n="ai_title">Assistente Botânica Bien Vivir</h3>
+                        <p data-i18n="ai_desc">Pergunte sobre luz, regas, espécies para varandas do Rio ou sobre o serviço de Babá de Plantas.</p>
+                    </div>
+
+                    <div class="ai-suggestions" id="ai-suggestions">
+                        <button type="button" class="ai-chip" data-i18n="ai_chip1" data-prompt-pt="Quais plantas resistem bem a uma varanda com sol forte no Rio?" data-prompt-es="¿Qué plantas resisten bien un balcón con sol fuerte en Río?">☀️ Sol forte na varanda</button>
+                        <button type="button" class="ai-chip" data-i18n="ai_chip2" data-prompt-pt="Quero plantas fáceis para apartamento com pouca luz natural." data-prompt-es="Quiero plantas fáciles para un departamento con poca luz natural.">🪴 Pouca luz em casa</button>
+                        <button type="button" class="ai-chip" data-i18n="ai_chip3" data-prompt-pt="Como funciona o serviço de Babá de Plantas?" data-prompt-es="¿Cómo funciona el servicio de Babá de Plantas?">🌿 Babá de Plantas</button>
+                    </div>
+
+                    <div class="ai-messages" id="ai-messages" role="log" aria-live="polite" aria-label="Conversa com a Assistente Botânica">
+                        <!-- Mensagens inseridas via script.js -->
+                    </div>
+
+                    <form class="ai-form" id="ai-form">
+                        <input type="text" id="ai-input" class="ai-input" maxlength="1000" autocomplete="off" placeholder="Digite sua dúvida sobre plantas ou paisagismo..." required>
+                        <button type="submit" class="btn btn-primary" id="ai-submit-btn" data-i18n="ai_btn_send">Perguntar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. CONTATO & LOCALIZAÇÃO
+             ========================================== -->
+        <section id="contato" class="contato-section">
+            <div class="container">
+                <div class="contato-grid">
+                    <!-- Formulário de Contato -->
+                    <div class="contato-form-container glass-card">
+                        <h3 data-i18n="form_title">Envie sua Mensagem</h3>
+                        <p data-i18n="form_desc">Agende uma consultoria com Paula ou tire dúvidas sobre nossas plantas, serviços e projetos sob medida.</p>
+                        
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name" data-i18n="form_lbl_name">Nome Completo</label>
+                                <input type="text" id="form-name" name="name" placeholder="Ex: Maria Souza" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email" data-i18n="form_lbl_email">E-mail</label>
+                                <input type="email" id="form-email" name="email" placeholder="Ex: maria@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone" data-i18n="form_lbl_phone">WhatsApp / Telefone</label>
+                                <input type="tel" id="form-phone" name="phone" placeholder="Ex: (21) 99958-4451" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message" data-i18n="form_lbl_msg">Mensagem</label>
+                                <textarea id="form-message" name="message" rows="4" placeholder="Conte um pouco sobre seu espaço ou o serviço que você procura..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn" data-i18n="form_btn_send">Enviar Mensagem</button>
+                            <p id="form-status" class="form-status-msg"></p>
+                        </form>
+                    </div>
+
+                    <!-- Dados Cadastrais & Loja Física -->
+                    <div class="contato-info-container">
+                        <span class="section-tag" data-i18n="loc_tag">Loja Física & Atendimento</span>
+                        <h2 data-i18n="loc_title">Visite a Bien Vivir no Centro</h2>
+                        <p class="info-intro" data-i18n="loc_intro">
+                            Nosso espaço foi pensado com muito acolhimento. Venha tomar um café conosco, escolher suas plantas ou conversar pessoalmente com Paula sobre seu projeto.
+                        </p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <circle cx="12" cy="10" r="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                                <div class="info-item-text">
+                                    <h4 data-i18n="loc_lbl_address">Endereço</h4>
+                                    <p>Rua Carlos Sampaio, 57 B - Centro (Cruz Vermelha)<br>Rio de Janeiro - RJ, CEP: 20200-000</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                                <div class="info-item-text">
+                                    <h4 data-i18n="loc_lbl_phone">WhatsApp & Telefone</h4>
+                                    <p><a href="https://wa.me/5521999584451" target="_blank" rel="noopener noreferrer">(21) 99958-4451</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <polyline points="12 6 12 12 16 14" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                                <div class="info-item-text">
+                                    <h4 data-i18n="loc_lbl_email">E-mail & CNPJ</h4>
+                                    <p>bemviverpaisagismo@gmail.com<br>CNPJ: 61.152.553/0001-54</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini Mapa / Loja -->
+                        <div class="map-placeholder glass-card">
+                            <img src="images/plantas.png" alt="Fachada e interior da loja Bien Vivir Paisagismo na Rua Carlos Sampaio 57 B" class="map-image" loading="lazy">
+                            <div class="map-overlay">
+                                <div class="map-overlay-card glass-panel">
+                                    <strong>Bien Vivir Paisagismo</strong>
+                                    <span data-i18n="map_hint">Rua Carlos Sampaio, 57 B • Cruz Vermelha</span>
+                                    <a href="https://maps.google.com/?q=Rua+Carlos+Sampaio,+57,+Centro,+Rio+de+Janeiro" target="_blank" rel="noopener noreferrer" class="btn btn-xs btn-primary" data-i18n="map_btn">Ver no Google Maps</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#inicio" class="logo footer-logo">
+                    <img src="images/logo.png" alt="Logo Bien Vivir Paisagismo" class="logo-img">
+                    <div class="logo-text-group">
+                        <span class="logo-main"><span class="logo-accent">Bien</span> Vivir</span>
+                        <span class="logo-sub">Paisagismo</span>
+                    </div>
+                </a>
+                <p data-i18n="footer_bio">Consultoria botânica humanizada, projetos de paisagismo e loja de plantas no Centro do Rio de Janeiro. Criado com amor por Paula.</p>
+                <p class="footer-cnpj">CNPJ: 61.152.553/0001-54</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4 data-i18n="footer_nav_title">Navegação</h4>
+                <ul>
+                    <li><a href="#inicio" data-i18n="nav_home">Início</a></li>
+                    <li><a href="#quem-somos" data-i18n="nav_about">Quem Somos</a></li>
+                    <li><a href="#servicos" data-i18n="nav_services">Serviços</a></li>
+                    <li><a href="#loja" data-i18n="nav_shop">Loja</a></li>
+                    <li><a href="#contato" data-i18n="nav_contact">Contato</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-social">
+                <h4 data-i18n="footer_social_title">Acompanhe Nosso Verde</h4>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/5521999584451" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p data-i18n="footer_copy">© 2026 Bien Vivir Paisagismo. Todos os direitos reservados.</p>
+                <p data-i18n="footer_made_in">"O inverno nunca falha em se tornar Primavera." 🌸</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Principal -->
+    <script src="script.js"></script>
+</body>
+</html>
