@@ -5,7 +5,9 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check script.js",
+    "lint": "node --check server.js && node --check script.js"
   },
   "dependencies": {
     "@google/genai": "^3.5.0"

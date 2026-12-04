@@ -94,7 +94,7 @@ const TRANSLATIONS = {
         srv_cta: "Solicitar Atendimento →",
 
         // Loja & Catálogo Digital
-        loja_tag: "Catálogo Digital & Loja Física",
+        loja_tag: "Catálogo Digital",
         loja_title: "Plantas Selecionadas & Quadros Vivos",
         loja_desc: "Peça seu catálogo atualizado pelo WhatsApp. Enviamos fotos reais das mudas, opções de vasos e links seguros para pagamento via PIX ou cartão!",
         cat_badge: "📲 Atendimento & Pagamento Fácil",
@@ -150,12 +150,11 @@ const TRANSLATIONS = {
         form_sending: "Enviando mensagem...",
         form_success: "Mensagem enviada com sucesso! A Paula entrará em contato em breve.",
         loc_tag: "Loja Física & Atendimento",
-        loc_title: "Visite a Bien Vivir no Centro",
-        loc_intro: "Nosso espaço foi pensado com muito acolhimento. Venha tomar um café conosco, escolher suas plantas ou conversar pessoalmente com Paula sobre seu projeto.",
+        loc_title: "Pida sua visita a Bien vivir",
+        loc_intro: "Agende uma consultoria, resolva suas dúvidas e cuide das suas plantas com as melhores dicas.",
         loc_lbl_address: "Endereço",
         loc_lbl_phone: "WhatsApp & Telefone",
         loc_lbl_email: "E-mail & CNPJ",
-        map_hint: "Rua Carlos Sampaio, 57 B • Cruz Vermelha",
         map_btn: "Ver no Google Maps",
 
         // Rodapé
@@ -251,7 +250,7 @@ const TRANSLATIONS = {
         srv_cta: "Solicitar Asesoría →",
 
         // Loja & Catálogo Digital
-        loja_tag: "Catálogo Digital y Tienda Física",
+        loja_tag: "Catálogo Digital",
         loja_title: "Plantas Seleccionadas y Cuadros Vivos",
         loja_desc: "Pide tu catálogo actualizado por WhatsApp. ¡Te enviamos fotos reales de las plantas, opciones de macetas y enlaces seguros para pago por transferencia o tarjeta!",
         cat_badge: "📲 Atención y Pago Fácil",
@@ -307,12 +306,11 @@ const TRANSLATIONS = {
         form_sending: "Enviando mensaje...",
         form_success: "¡Mensaje enviado con éxito! Paula se pondrá en contacto en breve.",
         loc_tag: "Tienda Física y Atención",
-        loc_title: "Visita Bien Vivir en el Centro",
-        loc_intro: "Nuestro espacio fue diseñado con calidez. Ven a tomar un café con nosotros, elegir tus plantas o conversar con Paula sobre tu proyecto.",
+        loc_title: "Pida su visita a Bien Vivir",
+        loc_intro: "Agenda una consultoría, resuelve tus dudas y cuida tus plantas con los mejores consejos.",
         loc_lbl_address: "Dirección",
         loc_lbl_phone: "WhatsApp y Teléfono",
         loc_lbl_email: "Correo Electrónico y CNPJ",
-        map_hint: "Rua Carlos Sampaio, 57 B • Cruz Vermelha",
         map_btn: "Ver en Google Maps",
 
         // Rodapé
